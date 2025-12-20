@@ -1,11 +1,7 @@
-package com.er.floworchestrator;
+package com.er.orchestrator;
 
-
-public class FlowOrchestratorApplication {
-
+class FlowOrchestratorApplicationTests {
     public static void main(String[] args) {
-
         System.out.println("Flow Orchestrator app");
     }
-
 }

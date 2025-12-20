@@ -10,6 +10,7 @@
 
     <modules>
         <module>app</module>
+        <module>core</module>
     </modules>
 
     <properties>
@@ -29,4 +30,11 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
 </project>
